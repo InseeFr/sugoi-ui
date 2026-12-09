@@ -197,11 +197,12 @@ export const DetailsApplication = () => {
 													.includes(
 														searchTerm,
 													) ||
-												group.description
-													.toLowerCase()
+												(group.description
+													?.toLowerCase()
 													.includes(
 														searchTerm,
-													)
+													) ??
+													false)
 											);
 										},
 									) || []
