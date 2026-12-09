@@ -30,7 +30,7 @@
 		"react-dom": "^18.0.0",
 		"react-i18next": "^17.0.16",
 		"react-mui-dropzone": "^4.0.7",
-		"react-redux": "^9.3.0",
+		"react-redux": "^9.3.1",
 		"react-router": "^7.18.5",
 		"redux": "^4.1.2",
 		"@redux-devtools/extension": "^4.0.1",
