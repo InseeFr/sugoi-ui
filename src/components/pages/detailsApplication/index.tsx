@@ -188,12 +188,22 @@ export const DetailsApplication = () => {
 							<GroupsViewer
 								groups={
 									application?.groups.filter(
-										(group) =>
-											group.name
-												.toLowerCase()
-												.includes(
-													groupeApplicatif.toLowerCase(),
-												),
+										(group) => {
+											const searchTerm =
+												groupeApplicatif.toLowerCase();
+											return (
+												group.name
+													.toLowerCase()
+													.includes(
+														searchTerm,
+													) ||
+												group.description
+													.toLowerCase()
+													.includes(
+														searchTerm,
+													)
+											);
+										},
 									) || []
 								}
 								realm={realm}
