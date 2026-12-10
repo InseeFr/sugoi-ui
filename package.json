@@ -14,7 +14,7 @@
 		"@mui/x-date-pickers": "^9.18.0",
 		"@reduxjs/toolkit": "^2.13.0",
 		"autosuggest-highlight": "^3.2.0",
-		"axios": "^1.20.0",
+		"axios": "^1.22.0",
 		"csstype": "^3.0.0",
 		"html-react-parser": "^6.1.9",
 		"i18next": "^27.1.1",
@@ -38,7 +38,7 @@
 	},
 	"overrides": {
 		"react-is": "^18.3.1",
-		"axios": "^1.20.0"
+		"axios": "^1.22.0"
 	},
 	"scripts": {
 		"start": "vite --open --port 3000",
