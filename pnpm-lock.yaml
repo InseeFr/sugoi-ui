@@ -48,8 +48,8 @@ importers:
         specifier: ^6.1.9
         version: 6.1.9(@types/react@18.3.28)(react@18.3.1)
       i18next:
-        specifier: ^27.1.1
-        version: 27.1.1(typescript@6.0.3)
+        specifier: ^27.2.12
+        version: 27.2.12(typescript@6.0.3)
       i18next-browser-languagedetector:
         specifier: ^8.3.1
         version: 8.3.1
@@ -82,7 +82,7 @@ importers:
         version: 18.3.1(react@18.3.1)
       react-i18next:
         specifier: ^18.0.3
-        version: 18.0.3(@types/react@18.3.28)(i18next@27.1.1(typescript@6.0.3))(react@18.3.1)(typescript@6.0.3)
+        version: 18.0.3(@types/react@18.3.28)(i18next@27.2.12(typescript@6.0.3))(react@18.3.1)(typescript@6.0.3)
       react-mui-dropzone:
         specifier: ^4.0.7
         version: 4.0.7(2992e65b27747aa16f620e7a0ad2fd18)
@@ -2053,8 +2053,8 @@ packages:
     resolution: {integrity: sha512-CfdQuwIVijbrS/fmiTAQYcYyje4nMbH9aIjKYhhm5bgVmWKWLOM1F7qrA1o63Jl1JxQcRjdtWhKlvDzyqV9aPg==}
     engines: {node: '>=18'}
 
-  i18next@27.1.1:
-    resolution: {integrity: sha512-Qq3aJizS3RXQ30crhx9BKQLrHoa6GKpgrOJjVZ9vgj3EBxAddrmVfDNUrAMxSUimw5Jc+ld4SSZUAzf1q4nGyQ==}
+  i18next@27.2.12:
+    resolution: {integrity: sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -5387,7 +5387,7 @@ snapshots:
 
   i18next-http-backend@4.0.10: {}
 
-  i18next@27.1.1(typescript@6.0.3):
+  i18next@27.2.12(typescript@6.0.3):
     optionalDependencies:
       typescript: 6.0.3
 
@@ -6086,10 +6086,10 @@ snapshots:
       prop-types: 15.8.1
       react: 18.3.1
 
-  react-i18next@18.0.3(@types/react@18.3.28)(i18next@27.1.1(typescript@6.0.3))(react@18.3.1)(typescript@6.0.3):
+  react-i18next@18.0.3(@types/react@18.3.28)(i18next@27.2.12(typescript@6.0.3))(react@18.3.1)(typescript@6.0.3):
     dependencies:
       html-parse-stringify: 4.0.1
-      i18next: 27.1.1(typescript@6.0.3)
+      i18next: 27.2.12(typescript@6.0.3)
       react: 18.3.1
     optionalDependencies:
       '@types/react': 18.3.28
