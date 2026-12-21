@@ -45,8 +45,8 @@ importers:
         specifier: ^3.2.4
         version: 3.2.4
       html-react-parser:
-        specifier: ^6.1.12
-        version: 6.1.12(@types/react@18.3.28)(react@18.3.1)
+        specifier: ^6.1.13
+        version: 6.1.13(@types/react@18.3.28)(react@18.3.1)
       i18next:
         specifier: ^27.2.12
         version: 27.2.12(typescript@6.0.3)
@@ -2018,8 +2018,8 @@ packages:
   html-parse-stringify@4.0.1:
     resolution: {integrity: sha512-0zHsZJrK7S3K2aucXWL6ycoYJ/iNtIcFHC/nYQgFklPtrv5LpJctIiSCroWZWeuoXvuyFdzp6KzjJQ+OT5MfFw==}
 
-  html-react-parser@6.1.12:
-    resolution: {integrity: sha512-fmOAhmIK7OvPJA2IQ6/BX0j3nzI1vB0oRYFH+u99vWr4zY0UHiRtBVWmma03D2TJ3kxD8FXbGTXYes7SHSfU3w==}
+  html-react-parser@6.1.13:
+    resolution: {integrity: sha512-xCqdCGNllwmftUSbWwFOQVnZPa0b1pWJdypK/xqoGdnIyQ0RCQ+7TI+MkY7fQle7WMeuQFXQeVJfwVRdzbgqmA==}
     peerDependencies:
       '@types/react': 0.14 || 15 || 16 || 17 || 18 || 19
       react: 0.14 || 15 || 16 || 17 || 18 || 19
@@ -5347,7 +5347,7 @@ snapshots:
 
   html-parse-stringify@4.0.1: {}
 
-  html-react-parser@6.1.12(@types/react@18.3.28)(react@18.3.1):
+  html-react-parser@6.1.13(@types/react@18.3.28)(react@18.3.1):
     dependencies:
       domhandler: 6.0.1
       html-dom-parser: 8.1.0
