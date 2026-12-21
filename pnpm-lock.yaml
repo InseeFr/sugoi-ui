@@ -148,8 +148,8 @@ importers:
         specifier: ^4.3.3
         version: 4.3.3(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
       cypress:
-        specifier: ^16.5.1
-        version: 16.5.1
+        specifier: ^16.6.0
+        version: 16.6.0
       eslint:
         specifier: ^9.39.5
         version: 9.39.5(jiti@2.7.0)(supports-color@8.1.1)
@@ -1519,8 +1519,8 @@ packages:
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
-  cypress@16.5.1:
-    resolution: {integrity: sha512-zKJQmgiF8ADn6i9kzgv2RaJqUr26JIEWNk/MwcPXE9Wnv1Ekq43oTvT/FGnrcEBCgez5Y+GGDzmvdUpZWiJ2xg==}
+  cypress@16.6.0:
+    resolution: {integrity: sha512-a/abeiS3Knz+V7WJU7pXGfgBoQTOP2T2Syq0y5pFStHZ7a92ojE0xw9v1L8fXCnUuPEsv+Hb300HRDPjizDKXw==}
     engines: {node: ^22.0.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
 
@@ -4722,7 +4722,7 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  cypress@16.5.1:
+  cypress@16.6.0:
     dependencies:
       '@cypress/request': 4.0.1
       '@cypress/xvfb': 1.2.4(supports-color@8.1.1)
