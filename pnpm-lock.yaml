@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@axa-fr/react-oidc':
-        specifier: ^7.30.5
-        version: 7.30.5(react@18.3.1)
+        specifier: ^7.31.5
+        version: 7.31.5(react@18.3.1)
       '@emotion/react':
         specifier: ^11.14.0
         version: 11.14.0(@types/react@18.3.28)(react@18.3.1)(supports-color@8.1.1)
@@ -201,14 +201,14 @@ packages:
   '@adobe/css-tools@4.5.0':
     resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==}
 
-  '@axa-fr/oidc-client-service-worker@7.30.5':
-    resolution: {integrity: sha512-5PkOzHmY0zrSWtbxwWubsGqyQsLzALLcPLn5tAYYgKBXlmaqL2gyjXI0zbOPbWjIu81SZaBAduqSwjbkQpMaGg==}
+  '@axa-fr/oidc-client-service-worker@7.31.5':
+    resolution: {integrity: sha512-pCiTMhAgQZV3B2vnwHa3EbQjYgtDjEjIqD9Miu638FGuk4PhRKLGWknz+cuCSlBeEX/hFpp7UP8WRiCHG/8NjQ==}
 
-  '@axa-fr/oidc-client@7.30.5':
-    resolution: {integrity: sha512-sxRoF7h47SpdzmUsg73zreVkIsfFELaNUd6av9iFOu7rDVgVGh2Erdce7xpURHNL2ta0d4ikAzKXHtxQPbIjLg==}
+  '@axa-fr/oidc-client@7.31.5':
+    resolution: {integrity: sha512-6McoR7f3bUiGBc0jVnt4TxVwU/fxYKAirbeS1sZQdMPhUOB+m49ygSq7cVDRoZQs4JzhIOm6hlrRnwGXI5R67Q==}
 
-  '@axa-fr/react-oidc@7.30.5':
-    resolution: {integrity: sha512-8fuaHahMfTO/GfFS5kvF6UCAfJ6v40xpMKJ9DazGGn0s3TFv0mlw6NKv2PciLiRntpNDPYVk+f6sP2u9hsRe1A==}
+  '@axa-fr/react-oidc@7.31.5':
+    resolution: {integrity: sha512-d9C2TURxMcplIKM9/iraJrkGK1+y/GymOA8Rhc61BL+u7hCBBXQYnNGIzhH3M4+7nGj+Wh5Q4zPcS3cA/GhXuA==}
     peerDependencies:
       react: ^17.0.0 || ^18.0.0 || ^19.0.0
 
@@ -3413,16 +3413,16 @@ snapshots:
 
   '@adobe/css-tools@4.5.0': {}
 
-  '@axa-fr/oidc-client-service-worker@7.30.5': {}
+  '@axa-fr/oidc-client-service-worker@7.31.5': {}
 
-  '@axa-fr/oidc-client@7.30.5':
+  '@axa-fr/oidc-client@7.31.5':
     dependencies:
-      '@axa-fr/oidc-client-service-worker': 7.30.5
+      '@axa-fr/oidc-client-service-worker': 7.31.5
 
-  '@axa-fr/react-oidc@7.30.5(react@18.3.1)':
+  '@axa-fr/react-oidc@7.31.5(react@18.3.1)':
     dependencies:
-      '@axa-fr/oidc-client': 7.30.5
-      '@axa-fr/oidc-client-service-worker': 7.30.5
+      '@axa-fr/oidc-client': 7.31.5
+      '@axa-fr/oidc-client-service-worker': 7.31.5
       react: 18.3.1
 
   '@babel/code-frame@7.29.7':
