@@ -45,8 +45,8 @@ importers:
         specifier: ^3.2.4
         version: 3.2.4
       html-react-parser:
-        specifier: ^6.1.12
-        version: 6.1.12(@types/react@18.3.28)(react@18.3.1)
+        specifier: ^6.1.14
+        version: 6.1.14(@types/react@18.3.28)(react@18.3.1)
       i18next:
         specifier: ^27.2.12
         version: 27.2.12(typescript@6.0.3)
@@ -2018,8 +2018,8 @@ packages:
   html-parse-stringify@4.0.1:
     resolution: {integrity: sha512-0zHsZJrK7S3K2aucXWL6ycoYJ/iNtIcFHC/nYQgFklPtrv5LpJctIiSCroWZWeuoXvuyFdzp6KzjJQ+OT5MfFw==}
 
-  html-react-parser@6.1.12:
-    resolution: {integrity: sha512-fmOAhmIK7OvPJA2IQ6/BX0j3nzI1vB0oRYFH+u99vWr4zY0UHiRtBVWmma03D2TJ3kxD8FXbGTXYes7SHSfU3w==}
+  html-react-parser@6.1.14:
+    resolution: {integrity: sha512-eJjfnkk/c/UWUH4umPAjUOE/luTnqR9rU4LhKQqfPEmLfZtp7twPGD5VUv6lUG79NH9Iigz8Qe/AQUtT9xjxWw==}
     peerDependencies:
       '@types/react': 0.14 || 15 || 16 || 17 || 18 || 19
       react: 0.14 || 15 || 16 || 17 || 18 || 19
@@ -2797,8 +2797,8 @@ packages:
       react: ^18.2.0
       react-dom: ^18.2.0
 
-  react-property@2.0.2:
-    resolution: {integrity: sha512-+PbtI3VuDV0l6CleQMsx2gtK0JZbZKbpdu5ynr+lbsuvtmgbNcS3VM0tuY2QjFNOcWxvXeHjDpy42RO+4U2rug==}
+  react-property@2.1.1:
+    resolution: {integrity: sha512-6jKFM5DItIkDillqRUb9Re9sTrOtQ6Qx/lRwI6fY3oYvlhWr2jvzluHY4Kc7/KOeThHTIfZZ25XCmMrz8VgzmQ==}
 
   react-redux@9.3.0:
     resolution: {integrity: sha512-KQopgqFo/p/fgmAs5qz6p5RWaNAzq40WAu7fJIXnQpYxFPbJYtsJPWvGeF2rOBaY/kEuV77AVsX8TsQzKm+A/g==}
@@ -5347,12 +5347,12 @@ snapshots:
 
   html-parse-stringify@4.0.1: {}
 
-  html-react-parser@6.1.12(@types/react@18.3.28)(react@18.3.1):
+  html-react-parser@6.1.14(@types/react@18.3.28)(react@18.3.1):
     dependencies:
       domhandler: 6.0.1
       html-dom-parser: 8.1.0
       react: 18.3.1
-      react-property: 2.0.2
+      react-property: 2.1.1
       style-to-js: 2.0.2
     optionalDependencies:
       '@types/react': 18.3.28
@@ -6117,7 +6117,7 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
       react-dropzone: 10.2.2(react@18.3.1)
 
-  react-property@2.0.2: {}
+  react-property@2.1.1: {}
 
   react-redux@9.3.0(@types/react@18.3.28)(react@18.3.1)(redux@4.2.1):
     dependencies:
